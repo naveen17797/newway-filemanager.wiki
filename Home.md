@@ -10,4 +10,4 @@ Download the package from our [github](https://github.com/naveen17797/newway-fil
 > http://hostname/Example
 
 ## Registration
-Newway file manager supports only one user, it is because it doesnt make any use of database, it just php to run and execute commands.After registering login with your credentials.After logging in you will see the home page of newway where you can experience the newway GUI
+Newway file manager supports only one user, it is because it doesnt make any use of database, it just needs php to run and execute commands.After registering, login with your credentials.After logging in you will see the home page of newway where you can use the newway file manager
